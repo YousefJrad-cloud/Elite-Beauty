@@ -1,0 +1,140 @@
+body {
+  font-family: 'Tajawal', sans-serif;
+  color: #333;
+  background: #fff;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+/* Container مع إطار */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  border: 1px solid #eee; /* الإطار */
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 12px;
+      text-align: center;
+
+}
+
+/* Header */
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+ width: 22px;
+    height: 23px;
+    border: 3px solid #c99c4dc2;
+    border-radius: 50%;
+}
+
+
+.logo-mini-text { font-weight: 700; font-size: 20px; }
+
+.header-center { flex: 1; text-align: center; }
+.logo-text { font-family: 'Playfair Display', serif; font-size: 30px; width: 230px;
+    max-width: 230px; }
+
+.header-right { display: flex; align-items: center; gap: 20px; }
+nav { display: flex; gap: 25px; }
+nav a { text-decoration: none; color: #333; font-weight: 500; transition: 0.3s; }
+nav a:hover { color: #c9a24d; }
+
+.hamburger { display: none; font-size: 28px; cursor: pointer; }
+
+/* Hero */
+.hero {
+  min-height: 80vh;
+  background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1599423300746-b62533397364') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h2 { font-size: 48px; margin-bottom: 15px; }
+.hero-content p { font-size: 20px; margin-bottom: 25px; }
+
+.btn {
+  display: inline-block;
+  padding: 14px 40px;
+  font-size: 18px;
+  border-radius: 30px;
+  background: #c9a24d;
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn:hover { background: #b28c3c; }
+
+/* Services */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+}
+
+.service {
+  background: #f9f9f9;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 15px;
+}
+.gallery-item { height: 150px; background: #ddd; border-radius: 10px; }
+
+footer {
+  text-align: center;
+}
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-content h2 { font-size: 40px; }
+  .hero-content p { font-size: 18px; }
+}
+
+@media (max-width: 768px) {
+  nav { display: none; flex-direction: column; position: absolute; top: 70px; right: 20px; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+  nav.active { display: flex; }
+  .hamburger { display: block; }
+
+  .hero-content h2 { font-size: 32px; }
+  .hero-content p { font-size: 16px; }
+  .btn { width: 80%; }
+}
+
+@media (max-width: 480px) {
+  .hero-content h2 { font-size: 26px; }
+  .hero-content p { font-size: 14px; }
+}
+/* افتراضي: Desktop */
+.logo-mini-text { display: none; } /* Elite بجانب اللوغو مخفي على Desktop */
+.logo-text { display: block; }     /* Elite Beauty ظاهر على Desktop */
+
+/* على الموبايل */
+@media (max-width: 768px) {
+  .logo-mini-text { display: block; }  /* Elite يظهر على الموبايل */
+  .logo-text { display: none; }        /* Elite Beauty يختفي على الموبايل */
+}
